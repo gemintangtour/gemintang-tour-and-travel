@@ -1,6 +1,6 @@
 // ====== PENGATURAN ======
 // Ganti dengan nomor WhatsApp Anda (format internasional, tanpa + dan tanpa spasi)
-const WHATSAPP_NUMBER = "6281234567890";
+const WHATSAPP_NUMBER = "6287709877169";
 
 // ====== Navbar: efek scroll & menu mobile ======
 const navbar = document.getElementById("navbar");
