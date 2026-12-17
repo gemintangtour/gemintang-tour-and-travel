@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemintang Tour and Travel | Biro Wisata Terpercaya</title>
+  <meta name="description" content="Gemintang Tour and Travel: paket wisata domestik dan luar negeri, tiket, hotel, dan rental kendaraan dengan harga bersahabat." />
+  <link rel="icon" type="image/png" href="logo-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="logo"><img src="logo.png" alt="Gemintang Tour and Travel" /></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">☰</button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#beranda">Beranda</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#paket">Paket Wisata</a>
+        <a href="#mengapa">Keunggulan</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kontak" class="btn btn-small">Hubungi Kami</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="beranda">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">Temukan Perjalanan, Ciptakan Kenangan</p>
+      <h1>Temukan Perjalanan Impian Bersama <em>Gemintang</em></h1>
+      <p class="hero-text">Dari pantai, gunung, hingga kota-kota dunia. Kami urus semuanya, Anda tinggal menikmati perjalanan.</p>
+      <div class="hero-actions">
+        <a href="#paket" class="btn">Lihat Paket Wisata</a>
+        <a href="#kontak" class="btn btn-outline">Konsultasi Gratis</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATISTIK -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div><strong data-count="1500">0</strong><span>Wisatawan Puas</span></div>
+      <div><strong data-count="120">0</strong><span>Destinasi</span></div>
+      <div><strong data-count="8">0</strong><span>Tahun Pengalaman</span></div>
+      <div><strong data-count="24">0</strong><span>Jam Layanan (Jam)</span></div>
+    </div>
+  </section>
+
+  <!-- LAYANAN -->
+  <section class="section" id="layanan">
+    <div class="container">
+      <h2 class="section-title">Layanan Kami</h2>
+      <p class="section-sub">Semua kebutuhan perjalanan Anda dalam satu tempat.</p>
+      <div class="grid grid-4">
+        <article class="card service">
+          <div class="icon">🏝️</div>
+          <h3>Paket Wisata</h3>
+          <p>Open trip dan private trip ke berbagai destinasi domestik maupun luar negeri.</p>
+        </article>
+        <article class="card service">
+          <div class="icon">✈️</div>
+          <h3>Tiket Pesawat &amp; Kereta</h3>
+          <p>Pemesanan tiket cepat dengan harga kompetitif dan pilihan jadwal lengkap.</p>
+        </article>
+        <article class="card service">
+          <div class="icon">🏨</div>
+          <h3>Hotel &amp; Penginapan</h3>
+          <p>Reservasi hotel, villa, dan homestay sesuai anggaran dan selera Anda.</p>
+        </article>
+        <article class="card service">
+          <div class="icon">🚐</div>
+          <h3>Rental Kendaraan</h3>
+          <p>Sewa mobil, hiace, dan bus pariwisata lengkap dengan pengemudi berpengalaman.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAKET -->
+  <section class="section section-alt" id="paket">
+    <div class="container">
+      <h2 class="section-title">Paket Wisata Populer</h2>
+      <p class="section-sub">Harga contoh, silakan hubungi kami untuk penawaran terbaru.</p>
+
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">Semua</button>
+        <button class="filter" data-filter="domestik">Domestik</button>
+        <button class="filter" data-filter="luarnegeri">Luar Negeri</button>
+      </div>
+
+      <div class="grid grid-3" id="packageGrid">
+        <article class="card package" data-category="domestik">
+          <div class="pkg-img bromo"><span class="badge">Favorit</span></div>
+          <div class="pkg-body">
+            <h3>Bromo </h3>
+            <p class="meta">📍 Jawa Timur </p>
+            <p>Gunung Bromo, Kawah Bromo, Pasir Berbisik, dan Bukit Teletubbies.</p>
+            <div class="pkg-foot">
+              <a href="#kontak" class="btn btn-small" data-paket="Bromo">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card package" data-category="domestik">
+          <div class="pkg-img bali"></div>
+          <div class="pkg-body">
+            <h3>Bali </h3>
+            <p class="meta">📍 Bali </p>
+            <p>Ubud, Tanah Lot, Uluwatu, dan pantai-pantai terbaik di Pulau Dewata.</p>
+            <div class="pkg-foot">
+              <a href="#kontak" class="btn btn-small" data-paket="Bali">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card package" data-category="domestik">
+          <div class="pkg-img komodo"><span class="badge">Baru</span></div>
+          <div class="pkg-body">
+            <h3>Labuan Bajo </h3>
+            <p class="meta">📍 Nusa Tenggara Timur </p>
+            <p>Pulau Padar, Pulau Komodo, Pink Beach, Pulau Kelor, dan Manta Point.</p>
+            <div class="pkg-foot">
+              <a href="#kontak" class="btn btn-small" data-paket="Labuan Bajo">Pesan</a>
+            </div>
+          </div>
+        </article>
+<!-- PAKET JOGJA -->
+<article class="card package" data-category="domestik">
+  <div class="pkg-img jogja"></div>
+  <div class="pkg-body">
+    <h3>Yogyakarta</h3>
+    <p class="meta">📍 Yogyakarta </p>
+    <p>Jelajahi Malioboro, Candi Prambanan, Keraton Yogyakarta, dan wisata alam.</p>
+    <div class="pkg-foot">
+      <a href="#kontak" class="btn btn-small" data-paket="Wisata Jogja">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<!-- PAKET MALANG -->
+<article class="card package" data-category="domestik">
+  <div class="pkg-img malang"></div>
+  <div class="pkg-body">
+    <h3>Batu - Malang</h3>
+    <p class="meta">📍 Malang, Jawa Timur </p>
+    <p>Nikmati Jatim Park, Museum Angkut, Kota Batu, dan wisata pegunungan.</p>
+    <div class="pkg-foot">
+      <a href="#kontak" class="btn btn-small" data-paket="Wisata Malang">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<!-- PAKET DIENG -->
+<article class="card package" data-category="domestik">
+  <div class="pkg-img dieng"></div>
+  <div class="pkg-body">
+    <h3>Dieng</h3>
+    <p class="meta">📍 Dieng, Jawa Tengah </p>
+    <p>Jelajahi Telaga Warna, Kawah Sikidang, Candi Arjuna, dan Bukit Sikunir.</p>
+    <div class="pkg-foot">
+      <a href="#kontak" class="btn btn-small" data-paket="Wisata Dieng">Pesan</a>
+    </div>
+  </div>
+</article>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section class="section" id="mengapa">
+    <div class="container why">
+      <div class="why-text">
+        <h2 class="section-title left">Mengapa Memilih Gemintang?</h2>
+        <ul class="checklist">
+          <li><strong>Harga transparan</strong> tanpa biaya tersembunyi.</li>
+          <li><strong>Itinerary fleksibel</strong> bisa disesuaikan dengan keinginan Anda.</li>
+          <li><strong>Pemandu berpengalaman</strong> dan ramah.</li>
+          <li><strong>Respon cepat</strong> via WhatsApp setiap hari.</li>
+          <li><strong>Pendampingan penuh</strong> dari keberangkatan hingga kepulangan.</li>
+        </ul>
+        <a href="#kontak" class="btn">Rencanakan Perjalanan</a>
+      </div>
+      <div class="why-box">
+        <div class="why-card"><span>⭐</span><p>Rating 4.9 dari wisatawan kami</p></div>
+        <div class="why-card"><span>🛡️</span><p>Perjalanan aman dan terencana</p></div>
+        <div class="why-card"><span>💬</span><p>Konsultasi gratis tanpa syarat</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="section section-alt" id="testimoni">
+    <div class="container">
+      <h2 class="section-title">Kata Mereka</h2>
+      <p class="section-sub">Contoh testimoni, ganti dengan ulasan asli pelanggan Anda.</p>
+      <div class="grid grid-3">
+        <blockquote class="card quote">
+          <p>"Trip Bromo-nya rapi banget, guide sabar dan fotonya bagus-bagus. Pasti repeat order!"</p>
+          <cite>— Rina, Surabaya</cite>
+        </blockquote>
+        <blockquote class="card quote">
+          <p>"Liburan keluarga ke Bali jadi mudah. Semua sudah diurus, kami tinggal santai."</p>
+          <cite>— Pak Hendra, Kediri</cite>
+        </blockquote>
+        <blockquote class="card quote">
+          <p>"Harga jelas dan admin responsif. Sangat direkomendasikan untuk trip rombongan."</p>
+          <cite>— Dewi, Malang</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="section contact" id="kontak">
+    <div class="container contact-grid">
+      <div>
+        <h2 class="section-title left">Hubungi Kami</h2>
+        <p>Isi formulir, pesan Anda akan langsung terbuka di WhatsApp kami.</p>
+        <ul class="contact-list">
+          
+<ul class="contact-list">
+  <li>
+    <em>📍</em>
+    <div>
+      <strong>Alamat Kantor</strong><br>
+      <a href="https://maps.app.goo.gl/LFwW2GS4JZddxEds8"
+         target="_blank" rel="noopener">
+        Jl. Glatik, Kebon, Ploso, Kec. Pacitan,
+        Kab. Pacitan, 36515
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <em>📞</em>
+    <div>
+      <strong>WhatsApp</strong><br>
+      <a href="https://wa.me/6287709877169"
+         target="_blank" rel="noopener">
+        0877-0987-7169 (Ryan)
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <em>✉️</em>
+    <div>
+      <strong>Email</strong><br>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gemintangwisatapacitan25@gmail.com"
+         target="_blank" rel="noopener">
+        gemintangwisatapacitan25@gmail.com
+      </a>
+    </div>
+  </li>
+</ul>
+
+          <li>🕘 <span>Senin – Sabtu, 08.00 – 20.00 WIB</span></li>
+        </ul>
+      </div>
+      <form class="card form" id="contactForm" novalidate>
+        <label>Nama
+          <input type="text" id="nama" placeholder="Nama lengkap" required />
+        </label>
+        <label>Paket / Tujuan
+          <input type="text" id="paket" placeholder="Contoh: Bromo – Ijen" />
+        </label>
+        <label>Jumlah Peserta
+          <input type="number" id="jumlah" min="1" value="2" />
+        </label>
+        <label>Pesan
+          <textarea id="pesan" rows="4" placeholder="Tanggal keberangkatan, kebutuhan khusus, dll."></textarea>
+        </label>
+        <button type="submit" class="btn btn-block">Kirim via WhatsApp</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="logo.png" alt="Gemintang Tour and Travel" />
+        <p>© <span id="year"></span> Gemintang Tour and Travel. Semua hak dilindungi.</p>
+      </div>
+      <p class="footer-links"><a href="#beranda">Kembali ke atas ↑</a></p>
+    </div>
+  </footer>
+
+  <!-- TOMBOL WHATSAPP MENGAMBANG -->
+  <a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
