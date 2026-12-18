@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gemintang Tour and Travel | Biro Wisata Terpercaya</title>
-  <meta name="description" content="Gemintang Tour and Travel: paket wisata domestik dan luar negeri, tiket, hotel, dan rental kendaraan dengan harga bersahabat." />
+  <meta name="description" content="Gemintang Tour and Travel: paket wisata domestik dan lokal Pacitan, tiket, hotel, dan rental kendaraan dengan harga bersahabat." />
   <link rel="icon" type="image/png" href="logo-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,8 +34,8 @@
     <div class="hero-overlay"></div>
     <div class="container hero-content">
       <p class="eyebrow">Temukan Perjalanan, Ciptakan Kenangan</p>
-      <h1>Temukan Perjalanan Impian Bersama <em>Gemintang</em></h1>
-      <p class="hero-text">Dari pantai, gunung, hingga kota-kota dunia. Kami urus semuanya, Anda tinggal menikmati perjalanan.</p>
+      <h1>Temukan Perjalanan Wisata Anda Bersama Kami <em>Gemintang Tour & Travel</em></h1>
+      <p class="hero-text">Dari wisata religi, gunung, laut, alam, hingga jelajah antar kota antar provinsi menikmati indahnya dunia, kami siap melayani sepenuh hati.</p>
       <div class="hero-actions">
         <a href="#paket" class="btn">Lihat Paket Wisata</a>
         <a href="#kontak" class="btn btn-outline">Konsultasi Gratis</a>
@@ -62,7 +62,7 @@
         <article class="card service">
           <div class="icon">🏝️</div>
           <h3>Paket Wisata</h3>
-          <p>Open trip dan private trip ke berbagai destinasi domestik maupun luar negeri.</p>
+          <p>Open trip dan private trip ke berbagai destinasi wisata di Indonesia.</p>
         </article>
         <article class="card service">
           <div class="icon">✈️</div>
@@ -90,13 +90,97 @@
       <p class="section-sub">Harga contoh, silakan hubungi kami untuk penawaran terbaru.</p>
 
       <div class="filters" id="filters">
-        <button class="filter active" data-filter="all">Semua</button>
-        <button class="filter" data-filter="domestik">Domestik</button>
+    <button class="filter active" data-filter="all">Semua</button>
+    <button class="filter" data-filter="domestik">Domestik</button>
+    <button class="filter" data-filter="lokal">Lokal Pacitan</button>
       </div>
+      <!-- 6 PILIHAN DESTINASI AWAL -->
+        
 
-      <div class="grid grid-3" id="packageGrid">
-        <article class="card package" data-category="domestik">
-          <div class="pkg-img bromo"><span class="badge">Favorit</span></div>
+<div class="grid grid-3" id="pilihanAwal">
+
+  <!-- BALI -->
+  <article class="card package">
+    <div class="pkg-img bali">
+      <span class="badge">Favorit</span>
+    </div>
+    <div class="pkg-body">
+      <h3>Bali</h3>
+      <p>Nikmati keindahan pantai, budaya, dan wisata alam Pulau Dewata.</p>
+      <button class="btn btn-small" data-tujuan="domestik">Lihat Paket</button>
+    </div>
+  </article>
+
+  <!-- BATU MALANG -->
+  <article class="card package">
+    <div class="pkg-img malang">
+      <span class="badge">Favorit</span>
+    </div>
+    <div class="pkg-body">
+      <h3>Batu – Malang</h3>
+      <p>Jelajahi wisata pegunungan, taman rekreasi, dan keindahan Kota Batu.</p>
+      <button class="btn btn-small" data-tujuan="domestik">Lihat Paket</button>
+    </div>
+  </article>
+
+  <!-- YOGYAKARTA -->
+  <article class="card package">
+    <div class="pkg-img jogja">
+      <span class="badge">Favorit</span>
+    </div>
+    <div class="pkg-body">
+      <h3>Yogyakarta</h3>
+      <p>Nikmati wisata budaya, sejarah, dan keindahan alam Yogyakarta.</p>
+      <button class="btn btn-small" data-tujuan="domestik">Lihat Paket</button>
+    </div>
+  </article>
+
+  <!-- GOA GONG -->
+  <article class="card package">
+    <div class="pkg-img lokal5">
+      <span class="badge">Favorit</span>
+    </div>
+    <div class="pkg-body">
+      <h3>Pantai Klayar</h3>
+      <p>Temukan keindahan goa dan pesona wisata alam Pacitan.</p>
+      <button class="btn btn-small" data-tujuan="lokal">Lihat Paket</button>
+    </div>
+  </article>
+
+  <!-- WATUKARUNG -->
+  <article class="card package">
+    <div class="pkg-img lokal2">
+      <span class="badge">Favorit</span>
+    </div>
+    <div class="pkg-body">
+      <h3>Pantai Kasap - Watukarung</h3>
+      <p>Nikmati keindahan pantai dan panorama alam Watukarung.</p>
+      <button class="btn btn-small" data-tujuan="lokal">Lihat Paket</button>
+    </div>
+  </article>
+
+  <!-- WISATA KOTA PACITAN -->
+  <article class="card package">
+    <div class="pkg-img lokal4">
+      <span class="badge">Favorit</span>
+    </div>
+    <div class="pkg-body">
+      <h3>Wisata Kota Pacitan</h3>
+      <p>Jelajahi wisata sejarah, pantai, dan keindahan Kota Pacitan.</p>
+      <button class="btn btn-small" data-tujuan="lokal">Lihat Paket</button>
+    </div>
+  </article>
+
+</div>
+
+<!-- DAFTAR PAKET DOMESTIK -->
+<div class="grid grid-3" id="daftarDomestik">
+
+  <!-- PAKET BROMO -->
+  <article class="card package" data-category="domestik">
+    <div class="pkg-img bromo">
+      <span class="badge">Favorit</span>
+    </div>
           <div class="pkg-body">
             <h3>Bromo </h3>
             <p class="meta">📍 Jawa Timur </p>
@@ -168,6 +252,95 @@
     </div>
   </div>
 </article>
+</div>
+
+<!-- DAFTAR PAKET LOKAL PACITAN -->
+<div class="grid grid-3 hide" id="daftarLokal">
+<!-- PAKET WISATA LOKAL PACITAN -->
+
+<!-- PAKET 1 -->
+<article class="card package" data-category="lokal">
+  <div class="pkg-img lokal5"></div>
+  <div class="pkg-body">
+    <h3>Pantai Klayar - Goa Gong</h3>
+    <p class="meta">📍 Pacitan | 1 Hari</p>
+    <p>Jelajahi keindahan Goa Gong, Pantai Klayar, dan Sungai Maron dalam satu perjalanan.</p>
+    <div class="pkg-foot">
+      <a href="#kontak" class="btn btn-small" data-paket="Goa Gong – Pantai Klayar">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<!-- PAKET 2 -->
+<article class="card package" data-category="lokal">
+  <div class="pkg-img lokal2"></div>
+  <div class="pkg-body">
+    <h3>Watukarung – Kasap</h3>
+    <p class="meta">📍 Pacitan | 1 Hari</p>
+    <p>Nikmati Pantai Watukarung, Pantai Kasap, dan Kali Cokel dengan pemandangan alam yang indah.</p>
+    <div class="pkg-foot">
+      <a href="#kontak" class="btn btn-small" data-paket="Watukarung – Kasap">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<!-- PAKET 3 -->
+<article class="card package" data-category="lokal">
+  <div class="pkg-img lokal3"></div>
+  <div class="pkg-body">
+    <h3>Beiji Park – Watukarung – Srau</h3>
+    <p class="meta">📍 Pacitan | 1 Hari</p>
+    <p>Kunjungi Beiji Park, Pantai Watukarung, dan Pantai Srau untuk menikmati pesona alam Pacitan.</p>
+    <div class="pkg-foot">
+      <a href="#kontak" class="btn btn-small" data-paket="Beiji Park – Watukarung – Srau">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<!-- PAKET 4 -->
+<article class="card package" data-category="lokal">
+  <div class="pkg-img lokal4"></div>
+  <div class="pkg-body">
+    <h3>Wisata Kota Pacitan</h3>
+    <p class="meta">📍 Pacitan | 1 Hari</p>
+    <p>Jelajahi Museum dan Galeri SBY-Ani, Pantai Teleng Ria, serta Pantai Pancer Door.</p>
+    <div class="pkg-foot">
+      <a href="#kontak" class="btn btn-small" data-paket="Wisata Kota Pacitan">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<!-- PAKET 5 -->
+<article class="card package" data-category="lokal">
+  <div class="pkg-img lokal1"></div>
+  <div class="pkg-body">
+    <h3>Pesona Wisata Alam</h3>
+    <p class="meta">📍 Pacitan | 2 Hari 1 Malam</p>
+    <p>
+      Hari 1: Goa Gong, Pantai Klayar, dan Pantai Banyu Tibo.
+      Hari 2: Pantai Buyutan dan Sungai Maron.
+    </p>
+    <div class="pkg-foot">
+      <a href="#kontak" class="btn btn-small" data-paket="Pesona Pantai Pacitan">Pesan</a>
+    </div>
+  </div>
+</article>
+
+<!-- PAKET 6 -->
+<article class="card package" data-category="lokal">
+  <div class="pkg-img lokal6"></div>
+  <div class="pkg-body">
+    <h3>Jelajah Sejarah dan Alam Pacitan</h3>
+    <p class="meta">📍 Pacitan | 2 Hari 1 Malam</p>
+    <p>
+      Hari 1: Museum Situs Song Terus dan Goa Gong.
+      Hari 2: Museum dan Galeri SBY-Ani, Pantai Teleng Ria, dan Pantai Pancer Door.
+    </p>
+    <div class="pkg-foot">
+      <a href="#kontak" class="btn btn-small" data-paket="Jelajah Sejarah dan Alam Pacitan">Pesan</a>
+    </div>
+  </div>
+</article>
       </div>
     </div>
   </section>
@@ -193,72 +366,88 @@
       </div>
     </div>
   </section>
+  
+<!-- KONTAK -->
+<section class="section contact" id="kontak">
+  <div class="container contact-grid">
 
-  <!-- KONTAK -->
-  <section class="section contact" id="kontak">
-    <div class="container contact-grid">
+    <!-- INFORMASI KONTAK -->
+   <div>
+  <h2 class="section-title left">Hubungi Kami</h2>
+  <p>Isi formulir, pesan Anda akan langsung terbuka di WhatsApp kami.</p>
+
+  <ul class="contact-list">
+    <li>
+      <em>📍</em>
       <div>
-        <h2 class="section-title left">Hubungi Kami</h2>
-        <p>Isi formulir, pesan Anda akan langsung terbuka di WhatsApp kami.</p>
-        <ul class="contact-list">
-          
-<ul class="contact-list">
-  <li>
-    <em>📍</em>
-    <div>
-      <strong>Alamat Kantor</strong><br>
-      <a href="https://maps.app.goo.gl/LFwW2GS4JZddxEds8"
-         target="_blank" rel="noopener">
-        Jl. Glatik, Kebon, Ploso, Kec. Pacitan,
-        Kab. Pacitan, 36515
-      </a>
-    </div>
-  </li>
-
-  <li>
-    <em>📞</em>
-    <div>
-      <strong>WhatsApp</strong><br>
-      <a href="https://wa.me/6287709877169"
-         target="_blank" rel="noopener">
-        0877-0987-7169 (Ryan)
-      </a>
-    </div>
-  </li>
-
-  <li>
-    <em>✉️</em>
-    <div>
-      <strong>Email</strong><br>
-      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gemintangwisatapacitan25@gmail.com"
-         target="_blank" rel="noopener">
-        gemintangwisatapacitan25@gmail.com
-      </a>
-    </div>
-  </li>
-</ul>
-
-          <li>🕘 <span>Senin – Sabtu, 08.00 – 20.00 WIB</span></li>
-        </ul>
+        <strong>Alamat Kantor</strong><br>
+        <a href="https://maps.app.goo.gl/LFwW2GS4JZddxEds8"
+           target="_blank" rel="noopener">
+          Jl. Glatik, Kebon, Ploso, Kec. Pacitan,
+          Kab. Pacitan, 36515
+        </a>
       </div>
-      <form class="card form" id="contactForm" novalidate>
-        <label>Nama
-          <input type="text" id="nama" placeholder="Nama lengkap" required />
-        </label>
-        <label>Paket / Tujuan
-          <input type="text" id="paket" placeholder="Contoh: Bromo – Ijen" />
-        </label>
-        <label>Jumlah Peserta
-          <input type="number" id="jumlah" min="1" value="2" />
-        </label>
-        <label>Pesan
-          <textarea id="pesan" rows="4" placeholder="Tanggal keberangkatan, kebutuhan khusus, dll."></textarea>
-        </label>
-        <button type="submit" class="btn btn-block">Kirim via WhatsApp</button>
-        <p class="form-note" id="formNote"></p>
-      </form>
-    </div>
-  </section>
+    </li>
+
+    <li>
+      <em>📞</em>
+      <div>
+        <strong>WhatsApp</strong><br>
+        <a href="https://wa.me/6287709877169"
+           target="_blank" rel="noopener">
+          0877-0987-7169 (Ryan)
+        </a>
+      </div>
+    </li>
+
+    <li>
+      <em>✉️</em>
+      <div>
+        <strong>Email</strong><br>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gemintangwisatapacitan25@gmail.com"
+           target="_blank" rel="noopener">
+          gemintangwisatapacitan25@gmail.com
+        </a>
+      </div>
+    </li>
+
+    <li>
+      <em>🕘</em>
+      <div>
+        <strong>Jam Operasional</strong><br>
+        Senin – Sabtu, 08.00 – 20.00 WIB
+      </div>
+    </li>
+  </ul>
+</div>
+
+    <!-- FORMULIR PEMESANAN -->
+    <form class="card form" id="contactForm" novalidate>
+      <label>Nama
+        <input type="text" id="nama" placeholder="Nama lengkap" required />
+      </label>
+
+      <label>Paket / Tujuan
+        <input type="text" id="namaPaket" placeholder="Contoh: Bromo – Ijen" />
+      </label>
+
+      <label>Jumlah Peserta
+        <input type="number" id="jumlah" min="1" value="2" />
+      </label>
+
+      <label>Pesan
+        <textarea id="pesan" rows="4" placeholder="Tanggal keberangkatan, kebutuhan khusus, dll."></textarea>
+      </label>
+
+      <button type="submit" class="btn btn-block">
+        Kirim via WhatsApp
+      </button>
+
+      <p class="form-note" id="formNote"></p>
+    </form>
+
+  </div>
+</section>
 
   <!-- FOOTER -->
   <footer class="footer">

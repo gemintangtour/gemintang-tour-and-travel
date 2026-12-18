@@ -16,25 +16,48 @@ navMenu.querySelectorAll("a").forEach((a) =>
   a.addEventListener("click", () => navMenu.classList.remove("open"))
 );
 
-// ====== Filter paket wisata ======
+
+// ====== Filter dan tampilan paket wisata ======
 const filters = document.querySelectorAll(".filter");
-const packages = document.querySelectorAll(".package");
+const pilihanAwal = document.getElementById("pilihanAwal");
+const daftarDomestik = document.getElementById("daftarDomestik");
+const daftarLokal = document.getElementById("daftarLokal");
+
+function tampilkanKategori(kategori) {
+  filters.forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.filter === kategori);
+  });
+
+  pilihanAwal.classList.toggle("hide", kategori !== "all");
+  daftarDomestik.classList.toggle("hide", kategori !== "domestik");
+  daftarLokal.classList.toggle("hide", kategori !== "lokal");
+}
 
 filters.forEach((btn) => {
   btn.addEventListener("click", () => {
-    filters.forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    const kategori = btn.dataset.filter;
-    packages.forEach((p) => {
-      p.classList.toggle("hide", kategori !== "all" && p.dataset.category !== kategori);
+    tampilkanKategori(btn.dataset.filter);
+  });
+});
+
+// Tombol pilihan pada enam kartu awal
+document.querySelectorAll("[data-tujuan]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    tampilkanKategori(btn.dataset.tujuan);
+
+    document.getElementById("paket").scrollIntoView({
+      behavior: "smooth"
     });
   });
 });
 
+// Tampilan awal
+tampilkanKategori("all");
+
+
 // ====== Tombol "Pesan" mengisi kolom paket di formulir ======
 document.querySelectorAll("[data-paket]").forEach((btn) => {
   btn.addEventListener("click", () => {
-    document.getElementById("paket").value = btn.dataset.paket;
+    document.getElementById("namaPaket").value = btn.dataset.paket;
   });
 });
 
@@ -45,7 +68,7 @@ const note = document.getElementById("formNote");
 form.addEventListener("submit", (e) => {
   e.preventDefault();
   const nama = document.getElementById("nama").value.trim();
-  const paket = document.getElementById("paket").value.trim();
+  const paket = document.getElementById("namaPaket").value.trim();
   const jumlah = document.getElementById("jumlah").value;
   const pesan = document.getElementById("pesan").value.trim();
 
