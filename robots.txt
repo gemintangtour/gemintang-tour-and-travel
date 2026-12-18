@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://gemintangtour.github.io/gemintang-tour-and-travel/sitemap.xml
